@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.3.12](https://github.com/hferreira23/ansible-docker/compare/1.3.11...1.3.12) (2026-12-17)
+
+
+### Build System
+
+* **deps:** bump docker/login-action from 4.7.0 to 4.8.0 in the github-actions group ([#73](https://github.com/hferreira23/ansible-docker/issues/73)) ([1adf47a](https://github.com/hferreira23/ansible-docker/commit/1adf47a85d59559c43f5f0cb25e0f4ce4ee1c846))
+* **deps:** bump the python-deps group across 1 directory with 2 updates ([#75](https://github.com/hferreira23/ansible-docker/issues/75)) ([710c0b3](https://github.com/hferreira23/ansible-docker/commit/710c0b3cbc8eedeec5fe83cf80c69afff795a577))
+
 ## [1.3.11](https://github.com/hferreira23/ansible-docker/compare/1.3.10...1.3.11) (2026-11-15)
 
 
